@@ -7,7 +7,7 @@
   "variable": [
     {
       "key": "baseUrl",
-      "value": "BASE_URL"
+      "value": "https://auth-api-11cv.onrender.com"
     },
     {
       "key": "token",
