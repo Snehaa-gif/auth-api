@@ -2,7 +2,7 @@
 
 User registration, login and a protected route using **JWT Bearer tokens**, built with **Node.js**, **Express.js** and **Mongoose (MongoDB)** following the **MVC** pattern.
 
-- **Live API:** LIVE_URL
+- **Live API:** https://auth-api-11cv.onrender.com (the free server sleeps when idle, so the first request can take up to a minute)
 - **Postman documentation:** [`postman/Auth-API.postman_collection.json`](postman/Auth-API.postman_collection.json)
 
 ## Endpoints
