@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auth API</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1f2937; line-height: 1.6; }
+    h1 { margin-bottom: 4px; }
+    p.sub { color: #6b7280; margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 24px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e5e7eb; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+    .m { font-weight: 700; font-family: monospace; }
+    .get { color: #059669; } .post { color: #d97706; } .put { color: #2563eb; } .delete { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <h1>🔐 Auth API</h1>
+  <p class="sub">User registration, login and protected routes with JWT Bearer tokens (Node.js, Express, MongoDB).</p>
+  <table>
+    <tr><th>Method</th><th>Endpoint</th><th>What it does</th></tr>
+    <tr><td class="m post">POST</td><td><code>/api/auth/register</code></td><td>Create an account (username, email, password)</td></tr>
+    <tr><td class="m post">POST</td><td><code>/api/auth/login</code></td><td>Log in and get a JWT</td></tr>
+    <tr><td class="m get">GET</td><td><code>/api/auth/me</code></td><td>Get your own details. Needs header <code>Authorization: Bearer &lt;token&gt;</code></td></tr>
+  </table>
+  <p>Use Postman (or any HTTP client) to call the endpoints.</p>
+</body>
+</html>
